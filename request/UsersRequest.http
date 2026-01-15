@@ -1,0 +1,19 @@
+GET http://localhost:8080/users/all
+
+### Récupéré le token
+POST http://localhost:8080/users/login
+Content-Type: application/json
+
+
+### Inscription d'un nouvel utilisateur
+
+POST http://localhost:8080/api/auth/register
+Content-Type: application/json
+
+{
+  "email": "utilisateur@example.com",
+  "password": "motdepasse123",
+  "nom": "Dupont",
+  "prenom": "Jean"
+}
+
